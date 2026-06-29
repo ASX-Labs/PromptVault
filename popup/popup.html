@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- Header -->
+  <div class="popup-header">
+    <div class="popup-logo">✦ PromptVault</div>
+    <span class="popup-version">v1.0</span>
+  </div>
+
+  <!-- Save Prompt Section -->
+  <div class="section" id="save-section">
+    <div class="section-label">SAVE NEW PROMPT</div>
+    <textarea id="prompt-input" placeholder="Paste or type a prompt to save..." rows="3"></textarea>
+    <input type="text" id="prompt-title" placeholder="Title (optional)">
+    <div class="save-row">
+      <select id="prompt-collection"></select>
+      <input type="text" id="prompt-tags" placeholder="Tags (comma separated)">
+    </div>
+    <button class="save-btn" id="save-btn">✦ Save to Vault</button>
+  </div>
+
+  <!-- Search -->
+  <div class="section">
+    <div class="section-label">YOUR VAULT</div>
+    <div class="search-row">
+      <input type="text" id="search-input" placeholder="Search prompts...">
+      <select id="filter-collection"></select>
+    </div>
+  </div>
+
+  <!-- Prompt List -->
+  <div class="prompt-list" id="prompt-list"></div>
+
+  <!-- Stats -->
+  <div class="stats-row">
+    <div class="stat-item">
+      <div class="stat-value" id="stat-total">0</div>
+      <div class="stat-label">Saved</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value" id="stat-collections">0</div>
+      <div class="stat-label">Collections</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value" id="stat-used">0</div>
+      <div class="stat-label">Used</div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="popup-footer">
+    <button class="footer-link" id="btn-import" title="Import">⬆ Import</button>
+    <button class="footer-link" id="btn-export" title="Export">⬇ Export</button>
+    <button class="footer-link" id="btn-options" title="Settings">⚙ Settings</button>
+  </div>
+
+  <input type="file" id="import-file" accept=".json" style="display:none">
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PromptVault — Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Sidebar -->
+    <nav class="sidebar">
+      <div class="sidebar-logo">✦ PromptVault</div>
+      <ul class="nav-list">
+        <li class="nav-item active" data-tab="collections">📁 Collections</li>
+        <li class="nav-item" data-tab="library">📚 Library</li>
+        <li class="nav-item" data-tab="data">💾 Data</li>
+        <li class="nav-item" data-tab="about">ℹ️ About</li>
+      </ul>
+    </nav>
+
+    <!-- Main -->
+    <div class="main-content">
+
+      <!-- Collections Tab -->
+      <div class="tab-panel active" id="tab-collections">
+        <h2 class="tab-title">Collections</h2>
+        <p class="tab-desc">Organize your prompts into collections for quick access.</p>
+
+        <div class="card">
+          <div class="card-label">ADD COLLECTION</div>
+          <div class="add-collection-row">
+            <input type="text" id="new-collection" placeholder="Collection name..." class="option-input">
+            <button class="save-btn" id="add-collection-btn">Add</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">YOUR COLLECTIONS</div>
+          <div id="collections-list" class="collections-list"></div>
+        </div>
+      </div>
+
+      <!-- Library Tab -->
+      <div class="tab-panel" id="tab-library">
+        <h2 class="tab-title">Prompt Library</h2>
+        <p class="tab-desc">Browse and manage all your saved prompts.</p>
+
+        <div class="library-toolbar">
+          <input type="text" id="lib-search" placeholder="Search..." class="option-input" style="flex:1">
+          <select id="lib-filter" class="option-select"></select>
+          <span class="prompt-count" id="lib-count">0 prompts</span>
+        </div>
+
+        <div id="library-list" class="library-list"></div>
+      </div>
+
+      <!-- Data Tab -->
+      <div class="tab-panel" id="tab-data">
+        <h2 class="tab-title">Data Management</h2>
+        <p class="tab-desc">Import, export, or clear your prompt vault data.</p>
+
+        <div class="card">
+          <div class="card-label">EXPORT</div>
+          <p class="card-desc">Download all your prompts and collections as a JSON file.</p>
+          <button class="save-btn" id="export-btn">⬇ Export All Data</button>
+        </div>
+
+        <div class="card">
+          <div class="card-label">IMPORT</div>
+          <p class="card-desc">Import prompts from a previously exported JSON file.</p>
+          <button class="save-btn secondary" id="import-btn">⬆ Import Data</button>
+          <input type="file" id="import-file" accept=".json" style="display:none">
+        </div>
+
+        <div class="card danger-card">
+          <div class="card-label">DANGER ZONE</div>
+          <p class="card-desc">Permanently delete all saved prompts and collections. This cannot be undone.</p>
+          <button class="danger-btn" id="clear-btn">🗑 Clear All Data</button>
+        </div>
+      </div>
+
+      <!-- About Tab -->
+      <div class="tab-panel" id="tab-about">
+        <h2 class="tab-title">About PromptVault</h2>
+        <p class="tab-desc">Save, organize, and instantly insert prompts into any AI platform.</p>
+
+        <div class="card">
+          <div class="card-label">VERSION</div>
+          <p class="about-text">PromptVault v1.0.0</p>
+        </div>
+
+        <div class="card">
+          <div class="card-label">KEYBOARD SHORTCUT</div>
+          <p class="about-text">Press <kbd>Alt</kbd> + <kbd>V</kbd> while on any supported AI site to open the prompt vault overlay.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-label">SUPPORTED SITES</div>
+          <div class="sites-list">
+            <div class="site-row"><span class="site-icon">🤖</span><span class="site-name">ChatGPT</span></div>
+            <div class="site-row"><span class="site-icon">🧠</span><span class="site-name">Claude</span></div>
+            <div class="site-row"><span class="site-icon">♊</span><span class="site-name">Gemini</span></div>
+            <div class="site-row"><span class="site-icon">🔍</span><span class="site-name">Perplexity</span></div>
+            <div class="site-row"><span class="site-icon">𝕏</span><span class="site-name">Grok</span></div>
+            <div class="site-row"><span class="site-icon">🌊</span><span class="site-name">DeepSeek</span></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">SYNC</div>
+          <p class="about-text">Prompts sync across devices automatically via Chrome Sync Storage. Sign into Chrome on multiple devices to access your vault everywhere.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-label">PRIVACY</div>
+          <p class="about-text">All data is stored locally in Chrome sync storage. No external APIs, no servers, no tracking.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
