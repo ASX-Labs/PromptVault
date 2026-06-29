@@ -1,6 +1,8 @@
 <div align="center">
 
-# ✦ PromptVault
+<img src="icons/icon128.png" alt="PromptVault" width="80">
+
+# PromptVault
 
 ### AI Prompt Library Chrome Extension
 
